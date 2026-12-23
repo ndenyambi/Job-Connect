@@ -1,16 +1,32 @@
 # Job Connect
 
-### How to clone the project
+A practice job-board application — browsing and posting job listings, built as a client/server exercise.
 
-Navigate into a preferred directory of your choice, open a terminal and run the command <br/>
-`git clone https://github.com/xinodeprinz/Job-Connect.git`
+## Tech stack
 
-### How to run the project
+- **Client:** React (Create React App), Redux Toolkit, React Router, Bootstrap, React Icons
+- **Server:** Node.js (Express)
 
-- Open the project folder on VS Code
-- Open a terminal and run the following commands:
-- `cd client`
-- `npm install`
-- `npm start`
+## Project structure
 
-Please make sure you have a stable internet connection, and if you need help, don't hesitate to contact me.
+```
+Job-Connect/
+├── client/   # React app
+└── server/   # Node/Express API
+```
+
+## Running it locally
+
+```bash
+git clone https://github.com/ndenyambi/Job-Connect.git
+cd Job-Connect
+
+# Server
+cd server && npm install && npm start
+
+# Client (in a separate terminal)
+cd client && npm install && npm start
+```
+
+---
+Developed by Nfor Nde Nyambi — https://nde.ndetek.com
